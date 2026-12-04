@@ -1,0 +1,7 @@
+build/
+out/
+.vs/
+*.user
+__pycache__/
+# Recordings, the real Ozone's DLL copy and built probes: local only (see docs/measuring.md)
+measurements/
